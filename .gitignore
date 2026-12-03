@@ -41,9 +41,8 @@ fort.*
 *.rmed
 
 # OpenFOAM
-processor*
+processor[0-9]*/
 postProcessing/
-[0-9]*/
 
 # Exudyn / PyChrono / FEMM / Elmer
 *.ans
@@ -59,3 +58,5 @@ postProcessing/
 .DS_Store
 Thumbs.db
 *.swp
+# Editor
+.vscode/
