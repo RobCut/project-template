@@ -1,0 +1,14 @@
+name: package-name
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - numpy
+  - scipy
+  - matplotlib
+  - pytest
+  - ruff
+  - ipykernel
+  - pip
+  - pip:
+      - -e .[dev]

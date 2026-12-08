@@ -1,4 +1,4 @@
-﻿# Python
+# Python
 __pycache__/
 *.py[cod]
 .pytest_cache/
@@ -8,9 +8,12 @@ __pycache__/
 build/
 dist/
 .venv/
-*.ipynb_checkpoints/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+.env
 
-# Julia
+# Julia (library repos ignore Manifest.toml; commit it in repos that ship examples)
 Manifest.toml
 *.jl.cov
 *.jl.*.cov
@@ -27,12 +30,10 @@ Manifest.toml
 
 # CalculiX / PrePoMax
 *.frd
-*.dat
 *.cvg
 *.sta
 *.12d
 *.eig
-*.out
 
 # code_aster
 fort.*
@@ -54,9 +55,19 @@ postProcessing/
 .~lock.*
 *.tmp
 
+# Data policy: no data files in the repo, only scripts that download them
+data/
+*.mat
+*.tdx
+# Tyre property files: only synthetic fixtures may be committed
+*.tir
+!tests/fixtures/*.tir
+!tests/fixtures/**/*.tir
+
 # System
 .DS_Store
 Thumbs.db
 *.swp
+
 # Editor
 .vscode/

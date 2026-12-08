@@ -1,4 +1,11 @@
-﻿*.FCStd binary
+* text=auto
+
+*.FCStd binary
+*.mat binary
+*.png binary
+*.jpg binary
+*.pdf binary
+
 *.fods text eol=lf
 *.step text eol=lf
 *.stp text eol=lf
@@ -6,3 +13,11 @@
 *.mo text eol=lf
 *.jl text eol=lf
 *.py text eol=lf
+*.toml text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.md text eol=lf
+*.tir text eol=lf
+*.sif text eol=lf
+*.inp text eol=lf
+*.geo text eol=lf
